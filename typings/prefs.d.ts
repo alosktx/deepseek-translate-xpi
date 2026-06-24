@@ -7,8 +7,11 @@
 declare namespace _ZoteroTypes {
   interface Prefs {
     PluginPrefsMap: {
-      "enable": boolean;
-      "input": string;
+      "apiEndpoint": string;
+      "apiKey": string;
+      "model": string;
+      "prompt": string;
+      "targetLang": string;
     };
   }
 }

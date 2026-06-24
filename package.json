@@ -1,24 +1,23 @@
 {
   "name": "zotero-plugin-template",
-  "type": "module",
-  "version": "3.1.0",
-  "description": "Zotero Plugin Template",
+  "version": "1.0.0",
+  "description": "DeepSeek Translate Plugin for Zotero",
   "config": {
-    "addonName": "Zotero Plugin Template",
-    "addonID": "addontemplate@euclpts.com",
-    "addonRef": "addontemplate",
-    "addonInstance": "AddonTemplate",
-    "prefsPrefix": "extensions.zotero.addontemplate"
+    "addonName": "DeepSeek Translate",
+    "addonID": "deeptranslate@example.com",
+    "addonRef": "deeptranslate",
+    "addonInstance": "DeepTranslate",
+    "prefsPrefix": "extensions.zotero.deeptranslate"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/windingwind/zotero-plugin-template.git"
+    "url": "https://github.com/example/deeptranslate.git"
   },
-  "author": "windingwind",
+  "author": "tangxiao",
   "bugs": {
-    "url": "https://github.com/windingwind/zotero-plugin-template/issues"
+    "url": ""
   },
-  "homepage": "https://github.com/windingwind/zotero-plugin-template#readme",
+  "homepage": "https://github.com/example/deeptranslate",
   "license": "AGPL-3.0-or-later",
   "scripts": {
     "start": "zotero-plugin serve",

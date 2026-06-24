@@ -1,5 +1,12 @@
-pref-title = 插件模板设置示例
-pref-enable =
-    .label = 开启
-pref-input = 输入
+pref-title = DeepSeek 翻译设置
+pref-apiEndpoint =
+    .label = API 地址
+pref-apiKey =
+    .label = API 密钥
+pref-model =
+    .label = 模型
+pref-targetLang =
+    .label = 目标语言
+pref-prompt =
+    .label = 翻译提示词
 pref-help = { $name } Build { $version } { $time }

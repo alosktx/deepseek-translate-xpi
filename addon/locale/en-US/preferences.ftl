@@ -1,5 +1,12 @@
-pref-title = Addon Template Example
-pref-enable =
-    .label = Enable
-pref-input = Input
+pref-title = DeepSeek Translate Settings
+pref-apiEndpoint =
+    .label = API Endpoint
+pref-apiKey =
+    .label = API Key
+pref-model =
+    .label = Model
+pref-targetLang =
+    .label = Target Language
+pref-prompt =
+    .label = Translation Prompt
 pref-help = { $name } Build { $version } { $time }
