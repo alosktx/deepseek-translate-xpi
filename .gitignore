@@ -12,5 +12,6 @@ tsconfig.tsbuildinfo
 # Scaffold
 .env
 .scaffold
-build
+build/*
+!build/deep-seek-translate.xpi
 logs
